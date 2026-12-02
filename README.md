@@ -21,6 +21,9 @@ Scored with the kit's official checker on the practice set:
 - **Score 670,078** (house baseline two-phase 1.0.0: 564,967)
 - All 10 instances answered, solutions 16–20 moves
 - Runtime ~23s for the set, inside the 60s wall
+- Deterministic: two runs on the practice set wrote byte-identical outputs
+
+Per-instance practice points: i001 812.5, i002 650, i003 634.3, i004 592, i005 767.3, i006 592, i007 592, i008 698.6, i009 712, i010 650.
 
 ## Run
 
